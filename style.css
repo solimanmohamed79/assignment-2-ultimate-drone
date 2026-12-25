@@ -1,0 +1,289 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff;
+    color: #222222;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: sticky;
+    background-color: purple;
+    border-radius: 15px;
+    margin-bottom: 21px;
+}
+.drone {
+    font-size: 40px;
+}
+nav {
+    display: flex;
+    gap: 21px;
+    font-size: 21px;
+}
+nav a {
+    color: black;
+}
+nav a:hover {
+    color: burlywood;
+    
+}
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.product-img  {
+    width: 50%;
+}
+.product-img img {
+    width: 100%;
+    border-radius: 21px;
+}
+.product-info {
+    width: 50%;
+}
+.title {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 21px;
+}
+.title span {
+    background-color: purple;
+    color: #fff;
+    padding: 14px;
+    border-radius: 21px;
+    font-size: 21;
+    margin-bottom: 21px;
+}
+.product-info h1 {
+    color: black;
+    font-size: 41px;
+    margin-bottom: 21px;
+}
+.product-info p {
+    color: #222222;
+    font-size: 21px;
+    margin-bottom: 21px;
+
+}
+.price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 21px;
+}
+.price h2 {
+    font-size: 31px;
+
+}
+.price del {
+    color: rebeccapurple;
+    font-size: 21px;
+}
+.price span {
+    background-color: rebeccapurple;
+    color: blanchedalmond;
+    border-radius: 7px;
+    font-size: 14px;
+}
+.product-info button {
+    background-color: purple;
+    color: beige;
+    width: 90%;
+    border-radius: 21px;
+    font-size: 31px;
+    cursor: pointer;
+    margin-bottom: 21px;
+
+}
+.wishlist button {
+    background-color: beige;
+    color: black;
+}
+.specifications h2{
+    text-align: center;
+    color: #222222;
+font-size: 41px;
+}
+.specifications span{
+    color: purple;
+}
+.specifications{
+    text-align: center;
+}
+.features {
+    background-color: whitesmoke;
+    text-align: center;
+}
+.features h2 {
+    font-size: 41px;
+    margin-bottom: 15px;
+}
+.features span {
+    color: purple;
+}
+.features p {
+    color: #222222;
+    font-size: 21px;
+}
+.features-container {
+    display: flex;
+    text-align: left;
+}
+.feature-card {
+    background-color: white;
+    padding: 31px;
+    border-radius: 21px;
+    border: 2px solid;
+    margin: 3px;
+}
+
+.feature-icon {
+    font-size: 50px;
+    background-color: plum;
+    color: purple;
+    width: 60px;
+}
+.feature-card h3{
+font-size: 21px;
+color: purple;
+    
+}
+.feature-card h2{
+    font-size: 31px;
+    margin-bottom: 21px;
+}
+.feature-quality{
+    border-top: 1px solid;
+}
+.feature-quality h2 {
+    color: purple;
+}
+.feature-quality p {
+    color: #222222;
+}
+.cs {
+    background-color: purple;
+    display: flex;
+    margin: 41px;
+    border-radius: 21px;
+    justify-content: space-between;
+    padding: 21px;
+}
+.accessories h4 {
+    color: antiquewhite;
+}
+.accessories h2 {
+    color: azure;
+}
+.accessories p {
+    color: antiquewhite;
+}
+.cs button {
+    cursor: pointer;
+    color: purple;
+    background-color: azure;
+    border-radius: 21px;
+    
+}
+.rating-reviews h2{
+    text-align: center;
+    font-size: 41px;
+}
+.rating-reviews span{
+    color: purple;
+}
+.rating-reviews p{
+    font-size: 21px;
+    color: #222222;
+    text-align: center;
+}
+.rating-container{
+    display: flex;
+    gap: 41px;
+
+}
+.rating {
+ background-color: whitesmoke;   
+ text-align: center;
+ border-radius: 21px;
+}
+.recommend{
+    display: flex;
+    gap: 30px;
+}
+.reviews {
+    display: flex;
+    flex-direction: column;
+    background-color: purple;
+    border-radius: 31px;
+    border: 1px solid;
+}
+
+.r-container {
+    display: flex;
+    justify-content: space-between;
+
+}
+.r-container img{
+    width: 7%;
+    height: 5%;
+    border-radius: 110px;
+}
+.purchase h3 {
+    background-color: plum;
+}
+.customer-review button {
+    cursor: pointer;
+    background-color: whitesmoke;
+    border-radius: 21px;
+    font-size: 31px;
+text-align: center;
+}
+.related-product {
+    background-color: plum;
+} 
+.accessories-t {
+    text-align: center;
+}
+.accessories-t h2{
+ font-size: 41px;   
+}
+.accessories-t span{
+    color: purple;
+}
+.product-container{
+        display: flex;
+    gap: 15px;
+}
+.product {
+    background-color: aliceblue;
+    text-align: left;
+    border-radius: 21px;
+
+}
+.product img {
+    width: 41%;
+    border-radius: 21px;
+
+}
+.product button {
+    font-size: 21px;
+    border-radius: 21px;
+    background-color: purple;
+    color: #fff;
+    cursor: pointer;
+}
+.lm button{
+    font-size: 37px;
+    color: bisque;
+    background-color: purple;
+    border-radius: 21px;
+    cursor: pointer;
+}
+
+
